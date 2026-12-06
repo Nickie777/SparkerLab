@@ -32,9 +32,9 @@ func id_message_is_playing() -> bool:
 
 func update_failure_message():
 	if is_frequency:
-		failure_message.text = "No recent distress calls received from {0}.{1}".format([current_string.left(-1), current_string[-1]])
+		failure_message.text = tr("No recent distress calls received from {0}.{1}").format([current_string.left(-1), current_string[-1]])
 	else:
-		failure_message.text = "{0} is not a recognised ID code".format([current_string])
+		failure_message.text = tr("{0} is not a recognised ID code").format([current_string])
 
 func recieve_morse_input(code: String):
 	if len(current_string) < id_length:

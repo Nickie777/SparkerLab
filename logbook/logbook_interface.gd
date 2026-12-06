@@ -35,7 +35,7 @@ func enter():
 func enter_station_frequency(station: Station, button: Button):
 	frequency_input = FREQUENCY_INPUT.instantiate()
 	get_tree().get_root().add_child(frequency_input)
-	frequency_input.name_label.text = "Frequency For " + station.my_name
+	frequency_input.set_station_name(station.my_name)
 
 	frequency_input.text_edit.text = str(snappedf(RadioManager.current_frequency, 0.1))
 	frequency_input.text_edit.set_caret_column(5)

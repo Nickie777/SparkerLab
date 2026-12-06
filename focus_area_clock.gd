@@ -57,7 +57,14 @@ func _process(delta: float) -> void :
 		if not (wait_time_hour or wait_time_minute) or wait_time_minute > 1:
 			wait_time += "s"
 
-		wait_time_label.text = "Wait for {0} until {1}".format([wait_time, "{0}:{1}".format([intended_time_hour, "%0*d" % [2, intended_time_minute]])])
+		if TranslationServer.get_locale() == "ru":
+			var parts: PackedStringArray = []
+			if wait_time_hour:
+				parts.append(_ru_duration(wait_time_hour, ["час", "часа", "часов"]))
+			if wait_time_minute or not wait_time_hour:
+				parts.append(_ru_duration(wait_time_minute, ["минуту", "минуты", "минут"]))
+			wait_time = " ".join(parts)
+		wait_time_label.text = tr("Wait for {0} until {1}").format([wait_time, "{0}:{1}".format([intended_time_hour, "%0*d" % [2, intended_time_minute]])])
 
 func _input(event):
 	super (event)
@@ -75,3 +82,12 @@ func _input(event):
 		tween.set_ease(Tween.EASE_IN)
 		tween.tween_property(wait_fade, "color:a", 0, FADE_TIME).from(1)
 		await tween.finished
+
+func _ru_duration(value: int, forms: Array) -> String:
+	var index = 2
+	if value % 100 < 11 or value % 100 > 14:
+		if value % 10 == 1:
+			index = 0
+		elif value % 10 >= 2 and value % 10 <= 4:
+			index = 1
+	return str(value) + " " + forms[index]

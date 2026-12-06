@@ -37,7 +37,7 @@ func start() -> void :
 
 	await tween.finished
 
-	ending_text.text += "\n\nPress Any Key"
+	ending_text.text += "\n\n" + tr("Press Any Key")
 
 	await any_key_pressed
 
@@ -49,7 +49,7 @@ func start() -> void :
 	await tween.finished
 	await any_key_pressed
 
-	ending_text.text = "\n\nThe End"
+	ending_text.text = "\n\n" + tr("The End")
 
 	tween = create_tween()
 	tween.tween_property(ending_text, "visible_ratio", 1, len(ending_text.text) * SCROLL_SPEED).from(0)
@@ -60,7 +60,7 @@ func start() -> void :
 	get_tree().quit()
 
 func _input(event):
-	if event is InputEventKey and event.pressed and not event.echo:
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode != KEY_F9:
 		any_key_pressed.emit()
 
 func get_results():
@@ -71,10 +71,10 @@ func get_results():
 
 
 	for station: Station in stations:
-		results_string += "{0}: {1}\n".format([station.my_name, station.guess_string()])
+		results_string += "{0}: {1}\n".format([station.my_name, tr(station.guess_string())])
 		if station.is_guessed_correctly():
 			correct_count += 1
 
-	results_string += "\n{0}/{1} Correct".format([correct_count, len(stations)])
+	results_string += ("\n" + tr("{0}/{1} Correct")).format([correct_count, len(stations)])
 
 	return results_string
