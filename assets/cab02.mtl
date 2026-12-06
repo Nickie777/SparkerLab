@@ -1,0 +1,25 @@
+# Exported from Godot Engine
+
+newmtl _2
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd cab02/_2.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd cab02/_3.png
+
+newmtl _53
+Kd 0.823529 0.823529 0.823529
+Ks 0.33 0.33 0.33
+map_Kd cab02/_53.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl _51
+Kd 0.701961 0.701961 0.701961
+Ks 0.33 0.33 0.33
+map_Kd cab02/_51.png

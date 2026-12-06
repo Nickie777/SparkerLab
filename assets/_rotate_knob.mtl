@@ -1,0 +1,11 @@
+# Exported from Godot Engine
+
+newmtl _7
+Kd 0.905882 0.831373 0.486275
+Ks 0.33 0.33 0.33
+map_Kd _rotate_knob/_7.png
+
+newmtl wood1
+Kd 0.945098 0.780392 0.168627
+Ks 0.33 0.33 0.33
+map_Kd _rotate_knob/wood1.png

@@ -1,0 +1,25 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://b1rkdc0tmde6t"]
+
+[ext_resource type="FontFile" uid="uid://bd8ijerldsrg0" path="res://fonts/NK57 Monospace Cd Rg.otf" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c0vfg"]
+bg_color = Color(0.662452, 0.662452, 0.662452, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nkdqc"]
+bg_color = Color(0.662745, 0.662745, 0.662745, 1)
+border_color = Color(0, 0, 0, 1)
+
+[resource]
+default_font = ExtResource("1")
+default_font_size = 29
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_focus_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/styles/focus = SubResource("StyleBoxFlat_c0vfg")
+Button/styles/normal = SubResource("StyleBoxFlat_nkdqc")
+Label/colors/font_color = Color(0.0509804, 0, 0, 1)

@@ -1,0 +1,45 @@
+# Exported from Godot Engine
+
+newmtl _25
+Kd 0.082353 0.086275 0.086275
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_25.png
+
+newmtl _28
+Kd 0.878431 0.862745 0.698039
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_28.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl _30
+Kd 0.807843 0.682353 0.309804
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_30.png
+
+newmtl _24
+Kd 0.745098 0.776471 0.776471
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_24.png
+
+newmtl _26
+Kd 0.352941 0.368627 0.368627
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_26.png
+
+newmtl _27
+Kd 0.086275 0.137255 0.082353
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_27.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/_3.png
+
+newmtl Steel_Brushed_Stainless
+Kd 0.717647 0.733333 0.745098
+Ks 0.33 0.33 0.33
+map_Kd _tapes01/Steel_Brushed_Stainless.jpg

@@ -1,0 +1,419 @@
+[gd_scene load_steps=18 format=3 uid="uid://bm8hshkmwhsgv"]
+
+[ext_resource type="Texture2D" uid="uid://cb31mdd0xmf27" path="res://scenes/shooting_star_sampler.png" id="1"]
+[ext_resource type="Shader" uid="uid://4riie5f2uvvj" path="res://shaders/sky01.gdshader" id="2"]
+
+[sub_resource type="Animation" id="Animation_wy0l1"]
+length = 60.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/clouds_light_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 15.1, 18.3, 29.9, 42.2, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.92549, 0.635294, 0.247059, 1), Color(0.654902, 0.180392, 0.6, 1), Color(0.705882, 0.227451, 0.443137, 1), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/top_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.788235, 0.984314, 0.945098, 1), Color(0.227451, 0.223529, 0.556863, 1), Color(0.788235, 0.984314, 0.945098, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/bottom_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.345098, 0.717647, 0.67451, 1), Color(0.133333, 0.478431, 0.713726, 1), Color(0.345098, 0.717647, 0.67451, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/sun_scatter")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.478431, 0.415686, 0.239216, 1), Color(0.576471, 0.364706, 0.184314, 1), Color(0.478431, 0.415686, 0.239216, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_tint")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.905882, 0.788235, 0.627451, 1), Color(0.905882, 0.788235, 0.627451, 1), Color(0.905882, 0.788235, 0.627451, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/stars_intensity")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.1, 3.6, 1.1]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_stars_intensity")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 10.0, 0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_intensity")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [2.4, 3.0, 2.4]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_star_sampler")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 29.9, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [ExtResource("1"), ExtResource("1"), ExtResource("1")]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_star_tint")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 29.8, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0.890196, 0.709804, 0.317647, 1), Color(0.890196, 0.709804, 0.317647, 1), Color(0.890196, 0.709804, 0.317647, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 30, 59.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.8, 10.0, 2.8]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astroOff")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 14.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -10.0]
+}
+
+[sub_resource type="Animation" id="Animation_trjjy"]
+resource_name = "dayCycle"
+length = 14.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/clouds_light_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0.745098, 0.611765, 0.890196, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/top_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.788235, 0.984314, 0.945098, 1), Color(0.380392, 0.180392, 0.619608, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/bottom_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.345098, 0.717647, 0.67451, 1), Color(0.133333, 0.133333, 0.431373, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/sun_scatter")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.478431, 0.415686, 0.239216, 1), Color(0.521569, 0.298039, 0.145098, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_tint")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.905882, 0.788235, 0.627451, 1), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/stars_intensity")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.1, 4.3]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_stars_intensity")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 10.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_intensity")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.4, 1.5]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_star_sampler")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("1"), ExtResource("1")]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/shooting_star_tint")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0.890196, 0.709804, 0.317647, 1)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("WorldEnvironment:environment:sky:sky_material:shader_parameter/astro_scale")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.5, 2.8]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cwskg"]
+_data = {
+&"RESET": SubResource("Animation_wy0l1"),
+&"dayCycle": SubResource("Animation_trjjy")
+}
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_802ew"]
+
+[sub_resource type="Curve" id="Curve_hj4dy"]
+_data = [Vector2(0.133333, 0.450549), 0.0, 0.0, 0, 0, Vector2(0.64, 0.934066), 0.0, 0.0, 0, 0, Vector2(0.886667, 0.901099), -0.633982, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_navah"]
+curve = SubResource("Curve_hj4dy")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_vlpsk"]
+noise_type = 2
+frequency = 0.0071
+fractal_octaves = 9
+fractal_lacunarity = 2.6
+fractal_gain = 0.55
+fractal_weighted_strength = 0.25
+cellular_jitter = 0.95
+cellular_return_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_trvdb"]
+seamless = true
+seamless_blend_skirt = 0.112
+noise = SubResource("FastNoiseLite_vlpsk")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_l0hbd"]
+noise_type = 2
+frequency = 0.0071
+fractal_octaves = 9
+fractal_lacunarity = 2.6
+fractal_gain = 0.55
+fractal_weighted_strength = 0.25
+cellular_jitter = 0.95
+cellular_return_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1bhnx"]
+seamless = true
+noise = SubResource("FastNoiseLite_l0hbd")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_21biy"]
+noise_type = 2
+frequency = 0.0071
+fractal_octaves = 9
+fractal_lacunarity = 2.6
+fractal_gain = 0.55
+fractal_weighted_strength = 0.25
+cellular_jitter = 0.95
+cellular_return_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1pecp"]
+seamless = true
+seamless_blend_skirt = 0.112
+noise = SubResource("FastNoiseLite_21biy")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tujb5"]
+shader = ExtResource("2")
+shader_parameter/cloud_shape_sampler = SubResource("NoiseTexture2D_1bhnx")
+shader_parameter/cloud_noise_sampler = SubResource("NoiseTexture2D_trvdb")
+shader_parameter/cloud_curves = SubResource("CurveTexture_navah")
+shader_parameter/clouds_samples = 32
+shader_parameter/shadow_sample = 4
+shader_parameter/clouds_density = 0.6
+shader_parameter/clouds_scale = 0.9
+shader_parameter/clouds_smoothness = 0.05
+shader_parameter/clouds_light_color = Color(0.752597, 0.535609, 0.438731, 1)
+shader_parameter/clouds_shadow_intensity = 1.0
+shader_parameter/high_clouds_sampler = SubResource("NoiseTexture2D_1pecp")
+shader_parameter/high_clouds_density = 0.7
+shader_parameter/top_color = Color(0.352879, 0.175636, 0.281235, 1)
+shader_parameter/bottom_color = Color(0.170415, 0.115635, 0.266111, 1)
+shader_parameter/sun_scatter = Color(0.142419, 0.112924, 0.0806453, 1)
+shader_parameter/astro_tint = Color(0.858495, 0.79535, 0.745551, 1)
+shader_parameter/astro_sampler = SubResource("CompressedTexture2D_802ew")
+shader_parameter/astro_scale = 0.8
+shader_parameter/astro_intensity = 2.4
+shader_parameter/astroOff = 0.0
+shader_parameter/stars_intensity = 1.1
+shader_parameter/shooting_stars_intensity = 0.0
+shader_parameter/shooting_star_sampler = ExtResource("1")
+shader_parameter/shooting_star_tint = Color(0.475654, 0.806308, 0.792183, 1)
+
+[sub_resource type="Sky" id="Sky_7fnjp"]
+sky_material = SubResource("ShaderMaterial_tujb5")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_trqxd"]
+background_mode = 2
+background_energy_multiplier = 0.73
+sky = SubResource("Sky_7fnjp")
+sky_rotation = Vector3(0, -1.17112, 0)
+ambient_light_source = 2
+ambient_light_color = Color(0.628098, 0.590582, 0.600162, 1)
+ambient_light_sky_contribution = 0.59
+ambient_light_energy = 1.73
+tonemap_mode = 2
+tonemap_exposure = 0.66
+tonemap_white = 1.61
+sdfgi_use_occlusion = true
+fog_light_color = Color(0.643137, 0.396078, 0.94902, 1)
+fog_light_energy = 0.56
+volumetric_fog_density = 0.0225
+volumetric_fog_anisotropy = -0.81
+volumetric_fog_detail_spread = 2.12132
+volumetric_fog_sky_affect = 0.06
+adjustment_enabled = true
+adjustment_contrast = 1.15
+adjustment_saturation = 0.8
+
+[node name="Node3D" type="Node3D"]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_cwskg")
+}
+autoplay = "dayCycle"
+
+[node name="WorldEnvironment2" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_trqxd")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -266.166, 104.714, -8.75047)
+light_color = Color(0.828112, 0.706247, 0.551575, 1)
+light_energy = 0.532
+light_indirect_energy = 0.97

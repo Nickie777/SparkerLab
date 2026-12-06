@@ -1,0 +1,11 @@
+# Exported from Godot Engine
+
+newmtl _38
+Kd 0.905882 0.87451 0.788235
+Ks 0.33 0.33 0.33
+map_Kd MAP/_38.png
+
+newmtl _55
+Kd 0.905882 0.87451 0.788235
+Ks 0.33 0.33 0.33
+map_Kd MAP/_55.png

@@ -1,0 +1,6 @@
+# Exported from Godot Engine
+
+newmtl Wood_Veneer_02
+Kd 0.745098 0.501961 0.356863
+Ks 0.33 0.33 0.33
+map_Kd _door/Wood_Veneer_02.jpg

@@ -1,0 +1,15 @@
+# Exported from Godot Engine
+
+newmtl _2
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd shelf02/_2.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd shelf02/_3.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33

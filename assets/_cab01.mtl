@@ -1,0 +1,10 @@
+# Exported from Godot Engine
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl Steel_Brushed_Stainless
+Kd 0.717647 0.733333 0.745098
+Ks 0.33 0.33 0.33
+map_Kd _cab01/Steel_Brushed_Stainless.jpg

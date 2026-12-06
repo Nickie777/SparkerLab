@@ -1,0 +1,10 @@
+# Exported from Godot Engine
+
+newmtl _7
+Kd 0.905882 0.831373 0.486275
+Ks 0.33 0.33 0.33
+map_Kd _knob/_7.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33

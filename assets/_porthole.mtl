@@ -1,0 +1,16 @@
+# Exported from Godot Engine
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd _porthole/_3.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl _49
+Kd 0.615686 0.631373 0.647059
+Ks 0.33 0.33 0.33
+d 0.09
+map_Kd _porthole/_49.jpg

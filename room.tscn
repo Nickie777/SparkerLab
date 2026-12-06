@@ -1,0 +1,885 @@
+[gd_scene load_steps=109 format=3 uid="uid://dht2b0r3h121o"]
+
+[ext_resource type="Script" uid="uid://b6a7v4hya0gef" path="res://room.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bqqtc2j3xmr5g" path="res://player.tscn" id="2"]
+[ext_resource type="ArrayMesh" uid="uid://b6tsy7a3smuhg" path="res://assets/_clock.obj" id="3"]
+[ext_resource type="ArrayMesh" uid="uid://bm4x3qntlxlx7" path="res://assets/docs.obj" id="4"]
+[ext_resource type="Script" uid="uid://h3xsl6g3hb5l" path="res://docs/focus_area_docs.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://ctxae2cqs16hy" path="res://docs/docs.tscn" id="6"]
+[ext_resource type="AudioStream" uid="uid://derdare2p38e1" path="res://assets/audio/page-flip.mp3" id="7"]
+[ext_resource type="ArrayMesh" uid="uid://cs1ytkjt06nhh" path="res://assets/_lamp.obj" id="8"]
+[ext_resource type="Texture2D" uid="uid://dtr67f56jqudv" path="res://assets/_lamp/_.jpg" id="9"]
+[ext_resource type="ArrayMesh" uid="uid://3yhnlnwh4p61" path="res://assets/_morse.obj" id="10"]
+[ext_resource type="Script" uid="uid://ylggnqer813h" path="res://morse_input/focus_area_morse_input.gd" id="11"]
+[ext_resource type="ArrayMesh" uid="uid://cqn4vg7h57fo0" path="res://assets/_rotate_morse.obj" id="12"]
+[ext_resource type="ArrayMesh" uid="uid://bpvj0cy4qws6m" path="res://assets/note.obj" id="13"]
+[ext_resource type="Script" uid="uid://bxo0ga8p0yddu" path="res://logbook/focus_area_logbook.gd" id="14"]
+[ext_resource type="PackedScene" uid="uid://clomthtjwhvrt" path="res://logbook/logbook_interface.tscn" id="15"]
+[ext_resource type="ArrayMesh" uid="uid://bi1l70m7wvnkv" path="res://assets/_porthole.obj" id="16"]
+[ext_resource type="ArrayMesh" uid="uid://b43w338jxbrta" path="res://assets/_clockhand.obj" id="17"]
+[ext_resource type="ArrayMesh" uid="uid://i2ipeixq4xci" path="res://assets/walls.obj" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://cl2pd6evduuqp" path="res://assets/_tapes04.obj" id="19"]
+[ext_resource type="PackedScene" uid="uid://bm8hshkmwhsgv" path="res://scenes/skyscene.tscn" id="20"]
+[ext_resource type="Script" uid="uid://c7mbx6clwucsx" path="res://stations/looping_station.gd" id="21"]
+[ext_resource type="Script" uid="uid://cauag4kso84t7" path="res://stations/messages/morse_message.gd" id="22"]
+[ext_resource type="Script" uid="uid://drcvapouvh2xi" path="res://stations/light_station.gd" id="23"]
+[ext_resource type="Script" uid="uid://gsg4c7134bo3" path="res://stations/messages/audio_message.gd" id="24"]
+[ext_resource type="AudioStream" uid="uid://dc8fftkkrfvr0" path="res://assets/audio/sparker_piano.ogg" id="25"]
+[ext_resource type="AudioStream" uid="uid://cdgrd5dgxp08o" path="res://assets/audio/numbers.ogg" id="26"]
+[ext_resource type="Script" uid="uid://kyyqhonyl1i" path="res://stations/moving_station.gd" id="27"]
+[ext_resource type="Script" uid="uid://bk5q23hgubjjh" path="res://stations/timed_station.gd" id="28"]
+[ext_resource type="Script" uid="uid://cp82w674a16ck" path="res://stations/messages/message.gd" id="28_cqr3i"]
+[ext_resource type="Script" uid="uid://wwm0k78qvnmi" path="res://stations/timed_message.gd" id="29"]
+[ext_resource type="Script" uid="uid://b24vl6g6iiws4" path="res://stations/password_station.gd" id="30"]
+[ext_resource type="Script" uid="uid://c3j4vxay2uyqa" path="res://stations/station.gd" id="31"]
+[ext_resource type="Script" uid="uid://dn4l72sesjvqk" path="res://stations/id_station.gd" id="32"]
+[ext_resource type="Script" uid="uid://c3425sb7v0noc" path="res://focus_area_radio.gd" id="33"]
+[ext_resource type="FontFile" uid="uid://dcwrkc7qonygs" path="res://fonts/Sixtyfour-Regular-VariableFont_BLED,SCAN.ttf" id="34"]
+[ext_resource type="ArrayMesh" uid="uid://cj8aa55bw85an" path="res://assets/_rotate_knob.obj" id="35"]
+[ext_resource type="Script" uid="uid://bglajykkdxorh" path="res://radio_speaker.gd" id="36"]
+[ext_resource type="AudioStream" uid="uid://cy24iw71a34dx" path="res://assets/audio/radio-noise.ogg" id="37"]
+[ext_resource type="Script" uid="uid://qe8boojtuewe" path="res://focus_area.gd" id="38"]
+[ext_resource type="Script" uid="uid://cip1m4ldtb85w" path="res://focus_area_clock.gd" id="39"]
+[ext_resource type="Theme" uid="uid://c7iji7ybwvkcl" path="res://theme_prompts.tres" id="40"]
+[ext_resource type="ArrayMesh" uid="uid://dh7mi6uc5ugie" path="res://assets/_rotate_clockhand.obj" id="41"]
+[ext_resource type="ArrayMesh" uid="uid://bhpwbihwdp174" path="res://assets/tape01.obj" id="42"]
+[ext_resource type="ArrayMesh" uid="uid://rrndnd78utq1" path="res://assets/tape03.obj" id="43"]
+[ext_resource type="ArrayMesh" uid="uid://72rgqqotkf1g" path="res://assets/desk.obj" id="44"]
+[ext_resource type="ArrayMesh" uid="uid://bre0lrpg0af5o" path="res://assets/radio.obj" id="45"]
+[ext_resource type="Texture2D" uid="uid://mwtym0dqtml5" path="res://assets/wood1.png" id="46"]
+[ext_resource type="ArrayMesh" uid="uid://c5flv5gviil5" path="res://assets/tapper.obj" id="47"]
+[ext_resource type="ArrayMesh" uid="uid://xulptsmed1im" path="res://assets/chair.obj" id="48"]
+[ext_resource type="ArrayMesh" uid="uid://cle3x0bfku7gi" path="res://assets/cab01.obj" id="49"]
+[ext_resource type="ArrayMesh" uid="uid://dfwdmpuyuoqps" path="res://assets/cab02.obj" id="50"]
+[ext_resource type="ArrayMesh" uid="uid://c3eu3w3o0lvgl" path="res://assets/door.obj" id="51"]
+[ext_resource type="Script" uid="uid://qdqyjoxriqjh" path="res://focus_area_exit.gd" id="52"]
+[ext_resource type="ArrayMesh" uid="uid://n0wkudxtexud" path="res://assets/desk_top.obj" id="53"]
+[ext_resource type="PackedScene" path="res://note.tscn" id="54"]
+[ext_resource type="AudioStream" uid="uid://ckc4iqqxeko00" path="res://assets/audio/water-ambience-indoors.ogg" id="55"]
+[ext_resource type="AudioStream" uid="uid://csmkufenyvdtm" path="res://assets/audio/ship-ambience.ogg" id="56"]
+[ext_resource type="Shader" uid="uid://b73jjxbhy2rv7" path="res://shaders/water_01.gdshader" id="57"]
+[ext_resource type="Script" uid="uid://cttvxl4nqe87g" path="res://blinking_light.gd" id="58"]
+[ext_resource type="ArrayMesh" uid="uid://d0u3m45s5ndpt" path="res://assets/MAP.obj" id="59"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xd51r"]
+size = Vector3(525.008, 173.348, 643.269)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_t0x1h"]
+viewport_path = NodePath("roomObjects/Docs2/FocusArea/Sprite3D/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sk81i"]
+resource_name = "_"
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.945098, 0.780392, 0.168627, 0.48)
+albedo_texture = ExtResource("9")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ghrkr"]
+resource_name = "FrontColor"
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qptem"]
+resource_name = "_"
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.945098, 0.780392, 0.168627, 0.48)
+albedo_texture = ExtResource("9")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_72p5s"]
+size = Vector3(0.358591, 0.153572, 0.206238)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yskd2"]
+size = Vector3(372.338, 79.7836, 515.962)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_xgd8w"]
+viewport_path = NodePath("roomObjects/Note/FocusArea/Sprite3D/SubViewport")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_l46xq"]
+data = PackedVector3Array(3200, 0, 0, 100, 0, 0, 3200, 2200, 0, 3200, 2200, 0, 100, 0, 0, 100, 2200, 0, 3200, 0, -100, 100, 0, -100, 3200, 0, 0, 3200, 0, 0, 100, 0, -100, 100, 0, 0, 100, 0, -100, 3200, 0, -100, 100, 2200, -100, 100, 2200, -100, 3200, 0, -100, 3200, 2200, -100, 100, 0, 0, 100, 0, -100, 100, 2200, 0, 100, 2200, 0, 100, 0, -100, 100, 2200, -100, 100, 2200, -100, 3200, 2200, -100, 100, 2200, 0, 100, 2200, 0, 3200, 2200, -100, 3200, 2200, 0, 3200, 0, -100, 3200, 0, 0, 3200, 2200, -100, 3200, 2200, -100, 3200, 0, 0, 3200, 2200, 0, 0, 0, 0, 0, 0, -3600, 3200, 0, 0, 3200, 0, 0, 0, 0, -3600, 3200, 0, -3600, 0, 0, -3600, 0, 0, 0, 0, -298, -3600, 0, -298, -3600, 0, 0, 0, 0, -298, 0, 3200, 0, -3600, 0, 0, -3600, 3200, -298, -3600, 3200, -298, -3600, 0, 0, -3600, 0, -298, -3600, 3200, 0, 0, 3200, 0, -3600, 3200, -298, 0, 3200, -298, 0, 3200, 0, -3600, 3200, -298, -3600, 0, 0, 0, 3200, 0, 0, 0, -298, 0, 0, -298, 0, 3200, 0, 0, 3200, -298, 0, 0, -298, -3600, 0, -298, 0, 3200, -298, -3600, 3200, -298, -3600, 0, -298, 0, 3200, -298, 0, 100, 0, -3600, 100, 0, 0, 100, 2200, -3600, 100, 2200, -3600, 100, 0, 0, 100, 2200, 0, 0, 0, -3600, 0, 0, 0, 100, 0, -3600, 100, 0, -3600, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 0, -3600, 0, 2200, 0, 0, 2200, 0, 0, 0, -3600, 0, 2200, -3600, 100, 0, 0, 0, 0, 0, 100, 2200, 0, 100, 2200, 0, 0, 0, 0, 0, 2200, 0, 0, 2200, 0, 0, 2200, -3600, 100, 2200, 0, 100, 2200, 0, 0, 2200, -3600, 100, 2200, -3600, 0, 0, -3600, 100, 0, -3600, 0, 2200, -3600, 0, 2200, -3600, 100, 0, -3600, 100, 2200, -3600, 3200, 0, -3500.02, 100, 0, -3500.02, 3200, 2200, -3500.02, 3200, 2200, -3500.02, 100, 0, -3500.02, 100, 2200, -3500.02, 3200, 0, -3600, 100, 0, -3600, 3200, 0, -3500.02, 3200, 0, -3500.02, 100, 0, -3600, 100, 0, -3500.02, 100, 0, -3600, 3200, 0, -3600, 100, 2200, -3600, 100, 2200, -3600, 3200, 0, -3600, 3200, 2200, -3600, 100, 0, -3500.02, 100, 0, -3600, 100, 2200, -3500.02, 100, 2200, -3500.02, 100, 0, -3600, 100, 2200, -3600, 100, 2200, -3600, 3200, 2200, -3600, 100, 2200, -3500.02, 100, 2200, -3500.02, 3200, 2200, -3600, 3200, 2200, -3500.02, 3200, 0, -3600, 3200, 0, -3500.02, 3200, 2200, -3600, 3200, 2200, -3600, 3200, 0, -3500.02, 3200, 2200, -3500.02, 3200, 0, -3600, 3200, 0, 0, 3200, 2200, -3600, 3200, 2200, -3600, 3200, 0, 0, 3200, 2200, 0, 3100, 0, -3600, 3100, 0, 0, 3200, 0, -3600, 3200, 0, -3600, 3100, 0, 0, 3200, 0, 0, 3100, 0, 0, 3100, 0, -3600, 3100, 2200, 0, 3100, 2200, 0, 3100, 0, -3600, 3100, 2200, -3600, 3200, 0, 0, 3100, 0, 0, 3200, 2200, 0, 3200, 2200, 0, 3100, 0, 0, 3100, 2200, 0, 3100, 2200, 0, 3100, 2200, -3600, 3200, 2200, 0, 3200, 2200, 0, 3100, 2200, -3600, 3200, 2200, -3600, 3100, 0, -3600, 3200, 0, -3600, 3100, 2200, -3600, 3100, 2200, -3600, 3200, 0, -3600, 3200, 2200, -3600)
+
+[sub_resource type="Resource" id="Resource_qptem"]
+script = ExtResource("22")
+text = "SOS"
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_cxymx"]
+script = ExtResource("22")
+text = "X"
+speed = 24.0
+end_padding = 4
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_kmf18"]
+script = ExtResource("22")
+text = "O"
+speed = 24.0
+end_padding = 4
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_15st2"]
+script = ExtResource("24")
+stream = ExtResource("25")
+metadata/_custom_type_script = "uid://gsg4c7134bo3"
+
+[sub_resource type="Resource" id="Resource_ghrkr"]
+script = ExtResource("22")
+text = "Currently Docked. RRS ID 4243"
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_6j7rs"]
+script = ExtResource("24")
+stream = ExtResource("26")
+metadata/_custom_type_script = "uid://gsg4c7134bo3"
+
+[sub_resource type="Resource" id="Resource_cqr3i"]
+script = ExtResource("22")
+text = "Currently receiving distress call from this frequency."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_rvwm4"]
+script = ExtResource("22")
+text = "Last Distress call 17:30. Incident not marked resolved."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_66x4o"]
+script = ExtResource("22")
+text = "Last Distress call 1 month ago. Incident  marked resolved."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_my3gr"]
+script = ExtResource("22")
+text = "HMS Valiant currently in distress."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_o8x6o"]
+script = ExtResource("22")
+text = "
+ID 9677. ID 9677. ID 9677."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_8ej4o"]
+script = ExtResource("29")
+message = SubResource("Resource_o8x6o")
+hour = 10
+minute = 42
+metadata/_custom_type_script = "uid://wwm0k78qvnmi"
+
+[sub_resource type="Resource" id="Resource_yja46"]
+script = ExtResource("22")
+text = "Password Accepted. Currently docked: HMS Iphicles. End message."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_uaf8u"]
+script = ExtResource("22")
+text = "Authorisation required."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_6afqp"]
+script = ExtResource("22")
+text = "Calling all Navy personnel. RRS Cerridwen at D8 with one survivor. Periodic broadcast to minimise chance they find me first. Please, if there is anyone out there, come to B6."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_wobxb"]
+script = ExtResource("29")
+message = SubResource("Resource_6afqp")
+hour = 17
+minute = 30
+metadata/_custom_type_script = "uid://wwm0k78qvnmi"
+
+[sub_resource type="Resource" id="Resource_72p5s"]
+script = ExtResource("22")
+text = "RRS Frequency 167.1"
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_fm864"]
+script = ExtResource("22")
+text = "RRS Frequency 164.8"
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="Resource" id="Resource_8fxbm"]
+script = ExtResource("22")
+text = "Input an ID code."
+speed = 24.0
+end_padding = 8
+metadata/_custom_type_script = "uid://cauag4kso84t7"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tbcvo"]
+size = Vector3(0.402221, 0.379068, 0.261658)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uea50"]
+resource_local_to_scene = true
+size = Vector3(0.583013, 0.57851, 0.157142)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_428t3"]
+resource_local_to_scene = true
+size = Vector3(0.104249, 0.113519, 0.110697)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3r3r5"]
+resource_local_to_scene = true
+size = Vector3(1.23254, 1.20068, 0.300623)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fldve"]
+resource_local_to_scene = true
+size = Vector3(0.480196, 0.486755, 0.0627205)
+
+[sub_resource type="PrismMesh" id="PrismMesh_uh4d7"]
+size = Vector3(0.03, 0.1, 0.005)
+
+[sub_resource type="PrismMesh" id="PrismMesh_i44yh"]
+size = Vector3(0.03, 0.16, 0.005)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fm864"]
+albedo_texture = ExtResource("46")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_fm864"]
+points = PackedVector3Array(2.70427, -0.0158651, -2.23457, 3.04764, 1.98232, -0.9857, 2.70427, 2.01486, -0.965359, 2.70427, 2.01486, -2.23457, 2.70427, -0.0158651, -0.965359, 3.04612, 0.025519, -2.2087, 3.04764, 0.0166809, -0.9857, 3.04612, 1.97348, -2.2087)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_qptem"]
+points = PackedVector3Array(0.161, 0.0764408, -3.35916, 0.48, 1.93244, -2.19927, 0.161, 1.92256, -2.20544, 0.48, 0.0665592, -2.19927, 0.48, 1.93244, -3.36533, 0.48, 0.0665592, -3.36533, 0.161, 0.0764408, -2.20544, 0.161, 1.92256, -3.35916)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qptem"]
+size = Vector3(0.144531, 1.21765, 0.595337)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fm864"]
+size = Vector3(3.2, 1.07551, 0.9)
+
+[sub_resource type="QuadMesh" id="QuadMesh_hwwg3"]
+size = Vector2(150, 600)
+orientation = 1
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_4ehf0"]
+frequency = 0.041
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xhafx"]
+noise = SubResource("FastNoiseLite_4ehf0")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_n451l"]
+noise_type = 0
+frequency = 0.0103
+offset = Vector3(177.78, 714.68, -105.26)
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_reub8"]
+width = 100
+height = 200
+noise = SubResource("FastNoiseLite_n451l")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cxymx"]
+render_priority = 0
+shader = ExtResource("57")
+shader_parameter/albedo = Color(0.233227, 0.195815, 0.33714, 1)
+shader_parameter/normalmap_tex = SubResource("NoiseTexture2D_xhafx")
+shader_parameter/normalmap_tex2 = SubResource("NoiseTexture2D_reub8")
+shader_parameter/direction1 = Vector2(2, -0.5)
+shader_parameter/direction2 = Vector2(-1, 1)
+shader_parameter/scroll_speed1 = 0.009
+shader_parameter/scroll_speed2 = 0.023
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8fxbm"]
+disable_ambient_light = true
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 20.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_fm864"]
+material = SubResource("StandardMaterial3D_8fxbm")
+radius = 0.1
+height = 0.2
+
+[node name="Room" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Player" parent="." instance=ExtResource("2")]
+transform = Transform3D(-0.996189, 0, 0.0872252, 0, 1, 0, -0.0872252, 0, -0.996189, 1.44617, -0.0952303, -2.79573)
+
+[node name="CabinLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.47128, 1.89237, -1.78307)
+light_color = Color(0.491133, 0.28364, 0.173392, 1)
+light_energy = 18.0
+light_indirect_energy = 5.242
+light_volumetric_fog_energy = 2.719
+light_size = 0.962
+omni_range = 1.919
+omni_attenuation = 1.163
+
+[node name="roomObjects" type="Node3D" parent="."]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+
+[node name="Clock" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.164001, 3.46201, -22.115)
+mesh = ExtResource("3")
+skeleton = NodePath("../..")
+
+[node name="Docs2" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("4")
+skeleton = NodePath("../..")
+
+[node name="FocusArea" type="Area3D" parent="roomObjects/Docs2"]
+transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0, 0)
+script = ExtResource("5")
+metadata/_custom_type_script = "uid://qe8boojtuewe"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="roomObjects/Docs2/FocusArea"]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 1293.01, 830.194, -677.78)
+shape = SubResource("BoxShape3D_xd51r")
+
+[node name="Camera3D" type="Camera3D" parent="roomObjects/Docs2/FocusArea"]
+transform = Transform3D(-1000, -1.92527e-05, -9.32014e-05, -9.25483e-05, -31.5157, 999.503, -2.21804e-05, 999.503, 31.5157, 1307.31, 1207.23, -661.072)
+fov = 60.0
+
+[node name="Sprite3D" type="Sprite3D" parent="roomObjects/Docs2/FocusArea"]
+transform = Transform3D(-1, 0, -8.74227e-08, 0, 1, 0, 8.74227e-08, 0, -1, 1293.21, 870.459, -676.3)
+pixel_size = 0.5
+axis = 1
+texture = SubResource("ViewportTexture_t0x1h")
+
+[node name="SubViewport" type="SubViewport" parent="roomObjects/Docs2/FocusArea/Sprite3D"]
+transparent_bg = true
+size = Vector2i(586, 632)
+
+[node name="Docs" parent="roomObjects/Docs2/FocusArea/Sprite3D/SubViewport" instance=ExtResource("6")]
+
+[node name="PageFlipSFX" type="AudioStreamPlayer" parent="roomObjects/Docs2/FocusArea"]
+stream = ExtResource("7")
+bus = &"SFX"
+
+[node name="Lamp" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+mesh = ExtResource("8")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_sk81i")
+surface_material_override/1 = SubResource("StandardMaterial3D_ghrkr")
+surface_material_override/2 = SubResource("StandardMaterial3D_qptem")
+
+[node name="Morse" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("10")
+skeleton = NodePath("../..")
+
+[node name="FocusArea" type="Area3D" parent="roomObjects/Morse"]
+script = ExtResource("11")
+metadata/_custom_type_script = "uid://qe8boojtuewe"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="roomObjects/Morse/FocusArea"]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 2.081, 0.827767, -0.845035)
+shape = SubResource("BoxShape3D_72p5s")
+
+[node name="Camera3D" type="Camera3D" parent="roomObjects/Morse/FocusArea"]
+transform = Transform3D(-0.950476, 0.237534, -0.200432, -0.0262808, 0.581161, 0.813364, 0.309685, 0.778351, -0.546137, 2.00554, 1.05814, -1.00004)
+fov = 60.0
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="roomObjects/Morse/FocusArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.07177, 0.815701, -0.848532)
+volume_db = 12.834
+pitch_scale = 0.8
+
+[node name="RotateMorse" type="MeshInstance3D" parent="roomObjects/Morse"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.02881, 0.854643, -0.845268)
+mesh = ExtResource("12")
+skeleton = NodePath("../../..")
+
+[node name="Note" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("13")
+skeleton = NodePath("../..")
+
+[node name="FocusArea" type="Area3D" parent="roomObjects/Note"]
+transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0, 0)
+script = ExtResource("14")
+metadata/_custom_type_script = "uid://qe8boojtuewe"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="roomObjects/Note/FocusArea"]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 1684.61, 824.503, -750.301)
+shape = SubResource("BoxShape3D_yskd2")
+
+[node name="Camera3D" type="Camera3D" parent="roomObjects/Note/FocusArea"]
+transform = Transform3D(-1000, -1.92527e-05, -9.32014e-05, -9.25483e-05, -31.5157, 999.503, -2.21804e-05, 999.503, 31.5157, 1688.24, 1088.15, -724.42)
+fov = 60.0
+
+[node name="Sprite3D" type="Sprite3D" parent="roomObjects/Note/FocusArea"]
+transform = Transform3D(-1, 0, -8.74227e-08, 0, 1, 0, 8.74227e-08, 0, -1, 1687.22, 805.274, -757.632)
+pixel_size = 0.5
+axis = 1
+texture = SubResource("ViewportTexture_xgd8w")
+
+[node name="SubViewport" type="SubViewport" parent="roomObjects/Note/FocusArea/Sprite3D"]
+transparent_bg = true
+size = Vector2i(375, 512)
+
+[node name="LogbookInterface" parent="roomObjects/Note/FocusArea/Sprite3D/SubViewport" instance=ExtResource("15")]
+
+[node name="Porthole" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("16")
+skeleton = NodePath("../..")
+
+[node name="Clockhand" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.18, 2.25, -0.25)
+visible = false
+mesh = ExtResource("17")
+skeleton = NodePath("../..")
+
+[node name="Clockhand2" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0.18, 2.25, -0.25)
+visible = false
+mesh = ExtResource("17")
+skeleton = NodePath("../..")
+
+[node name="Walls" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("18")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="roomObjects/Walls"]
+transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="roomObjects/Walls/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_l46xq")
+
+[node name="Tapes04" type="MeshInstance3D" parent="roomObjects"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+mesh = ExtResource("19")
+
+[node name="Node3D" parent="roomObjects" instance=ExtResource("20")]
+transform = Transform3D(-6.58913, 0, 7.52219, 0, 10, 0, -7.52219, 0, -6.58913, 102.055, 9.56447, -80.4803)
+
+[node name="Stations" type="Node" parent="."]
+
+[node name="DistressedShip" type="Node" parent="Stations"]
+script = ExtResource("21")
+message = SubResource("Resource_qptem")
+frequency = 127.2
+strength = 1
+my_name = "HMS Valiant"
+description = "Bellona-class coastal defence ship. Highest ranking command centre for Taranis Bay. 
+
+(Note: HMS vessels broadcast continuously only if they are docked, in distress, or relaying a distress call.)"
+metadata/_custom_type_script = "uid://c3j4vxay2uyqa"
+
+[node name="LightBeacon" type="Node" parent="Stations"]
+script = ExtResource("23")
+red_message = SubResource("Resource_cxymx")
+green_message = SubResource("Resource_kmf18")
+frequency = 131.5
+strength = 3
+my_name = "Beacon SWI-ITM"
+description = "Central Inlet Orientation Buoy."
+station_type = 2
+
+[node name="MusicStation" type="Node" parent="Stations"]
+script = ExtResource("21")
+message = SubResource("Resource_15st2")
+frequency = 134.9
+strength = 1
+my_name = "TBRC Melodic"
+description = "Taranis Bay Radio Corporation Melodic Station. \"Music chosen by sparkers, for sparkers!\""
+station_type = 4
+metadata/_custom_type_script = "uid://c3j4vxay2uyqa"
+
+[node name="Iphicles" type="Node" parent="Stations"]
+script = ExtResource("21")
+message = SubResource("Resource_ghrkr")
+frequency = 139.2
+my_name = "HMS Iphicles"
+description = "Roberts-class Monitor ship, assigned to the protection of research vessels in Taranis Bay. Twin ship of the Heracles (frequency is exactly 12 MHz below). Broadcasts ID of closest ship.
+
+(Note: HMS vessels broadcast continuously only if they are docked, in distress, or relaying a distress call.)"
+metadata/_custom_type_script = "uid://c3j4vxay2uyqa"
+
+[node name="NumberStation" type="Node" parent="Stations"]
+script = ExtResource("21")
+message = SubResource("Resource_6j7rs")
+frequency = 143.1
+strength = 1
+my_name = "Number Station?"
+description = "Seems to now be only broadcasting a time and a frequency. What for?"
+station_type = 5
+metadata/_custom_type_script = "uid://c3j4vxay2uyqa"
+
+[node name="MovingShip" type="Node" parent="Stations"]
+script = ExtResource("27")
+id_messages = Dictionary[String, ExtResource("28_cqr3i")]({
+"1272": SubResource("Resource_cqr3i"),
+"1648": SubResource("Resource_rvwm4"),
+"1671": SubResource("Resource_66x4o")
+})
+is_frequency = true
+message = SubResource("Resource_my3gr")
+frequency = 145.6
+my_name = "HMS Intrepid"
+description = "Offshore continuously patrolling vessel. Relays last received distress call. If sent a frequency of a ship, replies with the time of the last distress call sent by it.
+
+(Note: HMS vessels broadcast continuously only if they are docked, in distress, or relaying a distress call.)"
+metadata/_custom_type_script = "uid://kyyqhonyl1i"
+
+[node name="Heracles" type="Node" parent="Stations"]
+script = ExtResource("28")
+messages = Array[ExtResource("29")]([SubResource("Resource_8ej4o")])
+frequency = 151.2
+my_name = "HMS Heracles"
+description = "Roberts-class Monitor ship, assigned to the protection of research vessels in Taranis Bay. Twinned with Iphicles (frequency is exactly 12 MHz above). Broadcasts ID of closest ship. 
+
+(Note: HMS vessels broadcast continuously only if they are docked, in distress, or relaying a distress call.)"
+metadata/_custom_type_script = "uid://bk5q23hgubjjh"
+
+[node name="PasswordDockyard" type="Node" parent="Stations"]
+script = ExtResource("30")
+password = "2984"
+password_message = SubResource("Resource_yja46")
+message = SubResource("Resource_uaf8u")
+frequency = 155.0
+strength = 3
+my_name = "RND Taranis"
+description = "Encrypted broadcast channel for Royal Naval Dockyard Taranis. When accessed, replies with list of ships that are currently docked at it."
+station_type = 3
+metadata/_custom_type_script = "uid://b24vl6g6iiws4"
+
+[node name="Cerridwen" type="Node" parent="Stations"]
+script = ExtResource("28")
+messages = Array[ExtResource("29")]([SubResource("Resource_wobxb")])
+frequency = 164.8
+my_name = "RRS Cerridwen"
+description = "Royal Research Ship. Assigned to limiting the range and minimising the impact of the hazardous effects of assets extracted from the Taranis Oceanic Fault anomaly. Best chance of other survivors? Check for distress calls."
+station_type = 1
+metadata/_custom_type_script = "uid://bk5q23hgubjjh"
+
+[node name="YourShip" type="Node" parent="Stations"]
+script = ExtResource("31")
+frequency = 167.1
+strength = 3
+my_name = "RRS Nennius"
+description = "Royal Research Ship. Assigned to behavioural manipulation of assets extracted from the Taranis Oceanic Fault anomaly."
+station_type = 1
+metadata/_custom_type_script = "uid://c3j4vxay2uyqa"
+
+[node name="IDTower" type="Node" parent="Stations"]
+script = ExtResource("32")
+id_messages = Dictionary[String, ExtResource("28_cqr3i")]({
+"4243": SubResource("Resource_72p5s"),
+"9677": SubResource("Resource_fm864")
+})
+message = SubResource("Resource_8fxbm")
+frequency = 174.0
+strength = 1
+my_name = "RNIT - TB"
+description = "Royal Navy Identification Tower - Taranis Bay. If sent an ID, will reply with that ID's station type and associated frequency, if registered."
+station_type = 4
+metadata/_custom_type_script = "uid://dn4l72sesjvqk"
+
+[node name="RadioFocus" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.22125, 0.81271, -0.589967)
+script = ExtResource("33")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RadioFocus"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00872731, 0.055095, -0.0161438)
+shape = SubResource("BoxShape3D_tbcvo")
+
+[node name="Camera3D" type="Camera3D" parent="RadioFocus"]
+transform = Transform3D(-0.99981, -0.00787192, 0.017853, -3.52707e-08, 0.915002, 0.40345, -0.0195115, 0.403373, -0.914828, 0.0574811, 0.276343, -0.40179)
+fov = 60.0
+
+[node name="FrequencyLabel" type="Label3D" parent="RadioFocus"]
+unique_name_in_owner = true
+transform = Transform3D(-1, -6.40269e-09, 8.7188e-08, 0, 0.997315, 0.0732382, -8.74228e-08, 0.0732382, -0.997315, 0.0419978, 0.112385, -0.125)
+pixel_size = 0.001
+texture_filter = 0
+modulate = Color(0.815686, 0.654902, 0, 0.396078)
+outline_modulate = Color(0.0330921, 0.00430755, 2.25613e-09, 0.686275)
+text = "125.0"
+font = ExtResource("34")
+font_size = 36
+
+[node name="Frequencylight" type="SpotLight3D" parent="RadioFocus/FrequencyLabel"]
+transform = Transform3D(1, 9.60161e-09, -1.74552e-07, 1.60005e-08, -0.999326, 0.0366959, -1.74082e-07, -0.0366959, -0.999326, 0, 0.00540239, -0.0735666)
+light_color = Color(0.940751, 0.85562, 0, 1)
+spot_range = 0.557
+spot_attenuation = 2.66
+spot_angle = 50.0
+spot_angle_attenuation = 2.07053
+
+[node name="RadioDial" type="Node3D" parent="RadioFocus"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.114288, 0.120388, -0.128215)
+
+[node name="RotateKnob" type="MeshInstance3D" parent="RadioFocus/RadioDial"]
+transform = Transform3D(1, 0, 0, 0, 0.258819, 0.965926, 0, -0.965926, 0.258819, -0.00402188, -0.00275695, 0.00709701)
+mesh = ExtResource("35")
+skeleton = NodePath("../../..")
+
+[node name="Bulbs" type="Node3D" parent="RadioFocus"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.271826, 0)
+
+[node name="Bulb1" type="OmniLight3D" parent="RadioFocus/Bulbs"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.106784, 0.524061, -0.0498651)
+visible = false
+light_color = Color(0.954458, 2.11775e-06, 9.62615e-07, 1)
+light_energy = 3.407
+light_indirect_energy = 2.416
+light_volumetric_fog_energy = 0.795
+light_size = 0.035
+omni_range = 0.169
+omni_attenuation = 0.823
+
+[node name="Bulb2" type="OmniLight3D" parent="RadioFocus/Bulbs"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0401022, 0.524061, -0.0498651)
+visible = false
+light_color = Color(0.952941, 0.564706, 0, 1)
+light_energy = 3.407
+light_indirect_energy = 2.416
+light_volumetric_fog_energy = 0.795
+light_size = 0.035
+omni_range = 0.169
+omni_attenuation = 0.823
+
+[node name="Bulb3" type="OmniLight3D" parent="RadioFocus/Bulbs"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02858, 0.524061, -0.0498651)
+visible = false
+light_color = Color(0.365264, 1, 0.33595, 1)
+light_energy = 6.239
+light_indirect_energy = 2.416
+light_volumetric_fog_energy = 0.795
+light_size = 0.035
+omni_range = 0.169
+omni_attenuation = 0.823
+
+[node name="RadioSpeaker" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.03435, 0.992351, -0.572297)
+script = ExtResource("36")
+
+[node name="NoiseStream" type="AudioStreamPlayer3D" parent="RadioSpeaker"]
+stream = ExtResource("37")
+autoplay = true
+bus = &"SFX"
+
+[node name="WindowFocus" type="Area3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0.190691, 0.5, -1.66608)
+script = ExtResource("38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowFocus"]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -0.0476342, 0.716566, 0.0659377)
+shape = SubResource("BoxShape3D_uea50")
+
+[node name="Camera3D" type="Camera3D" parent="WindowFocus"]
+transform = Transform3D(-1, -1.92527e-08, -9.32014e-08, -2.47687e-08, 0.998225, 0.0595505, 9.18895e-08, 0.0595505, -0.998225, 0, 0.772763, -0.513243)
+fov = 60.0
+
+[node name="StickyFocus" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.90314, 0.5, -1.35588)
+script = ExtResource("38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StickyFocus"]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -0.187263, 0.737823, 0.000591516)
+shape = SubResource("BoxShape3D_428t3")
+
+[node name="Camera3D" type="Camera3D" parent="StickyFocus"]
+transform = Transform3D(1.35601e-07, 0.0595505, -0.998225, -2.47687e-08, 0.998225, 0.0595505, 1, 1.66496e-08, 1.36835e-07, -0.384187, 0.749992, 0.00351655)
+fov = 60.0
+
+[node name="MapFocus" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.48312, 0.5, -3.27074)
+script = ExtResource("38")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MapFocus"]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0.189861, 0.679377, -0.246769)
+shape = SubResource("BoxShape3D_3r3r5")
+
+[node name="Camera3D" type="Camera3D" parent="MapFocus"]
+transform = Transform3D(1, 1.40466e-08, 1.80469e-07, -2.47687e-08, 0.998225, 0.0595505, -1.79313e-07, -0.0595505, 0.998225, 0.0780652, 0.762256, 1.04918)
+fov = 60.0
+
+[node name="ClockFocus" type="Area3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0.139988, 0.5, -1.07032)
+script = ExtResource("39")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ClockFocus"]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0.0092957, 0.867914, 0.0052783)
+shape = SubResource("BoxShape3D_fldve")
+
+[node name="Camera3D" type="Camera3D" parent="ClockFocus"]
+transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0.0141529, 0.863104, -0.276558)
+fov = 60.0
+
+[node name="WaitTimeLabel" type="Label" parent="ClockFocus"]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -215.0
+offset_top = -132.0
+offset_right = 217.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme = ExtResource("40")
+text = "Wait 0 hours until time."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HourHandPivot" type="Node3D" parent="ClockFocus"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0125043, 0.871581, -0.00299101)
+
+[node name="HourHand" type="MeshInstance3D" parent="ClockFocus/HourHandPivot"]
+transform = Transform3D(1, 0, 0, 0, 0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 0.025, 0)
+mesh = SubResource("PrismMesh_uh4d7")
+skeleton = NodePath("../..")
+
+[node name="MinuteHandPivot" type="Node3D" parent="ClockFocus"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0125043, 0.871581, -0.00299101)
+
+[node name="RotateClockhand" type="MeshInstance3D" parent="ClockFocus/MinuteHandPivot"]
+transform = Transform3D(-4.30473e-08, -7.5904e-09, 1, -0.173648, 0.984808, 0, -0.984808, -0.173648, -4.37114e-08, 0.00131583, -0.000121397, -0.000173945)
+mesh = ExtResource("41")
+skeleton = NodePath("../../..")
+
+[node name="MinuteHand" type="MeshInstance3D" parent="ClockFocus/MinuteHandPivot"]
+transform = Transform3D(1, 0, 0, 0, 0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 0.025, 0)
+mesh = SubResource("PrismMesh_i44yh")
+skeleton = NodePath("../..")
+
+[node name="WaitFade" type="ColorRect" parent="ClockFocus"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Tape01" type="MeshInstance3D" parent="."]
+mesh = ExtResource("42")
+
+[node name="Tape03" type="MeshInstance3D" parent="."]
+mesh = ExtResource("43")
+
+[node name="Desk" type="MeshInstance3D" parent="."]
+mesh = ExtResource("44")
+
+[node name="Radio" type="MeshInstance3D" parent="."]
+mesh = ExtResource("45")
+
+[node name="Tapper" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_fm864")
+mesh = ExtResource("47")
+
+[node name="Chair" type="MeshInstance3D" parent="."]
+mesh = ExtResource("48")
+
+[node name="Cab01" type="MeshInstance3D" parent="."]
+mesh = ExtResource("49")
+skeleton = NodePath("StaticBody3D")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cab01"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cab01/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_fm864")
+
+[node name="Cab02" type="MeshInstance3D" parent="."]
+mesh = ExtResource("50")
+skeleton = NodePath("../roomObjects")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cab02"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cab02/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_qptem")
+
+[node name="Door" type="MeshInstance3D" parent="."]
+mesh = ExtResource("51")
+
+[node name="DoorFocus" type="Area3D" parent="Door"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1, 0, -2.8)
+script = ExtResource("52")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door/DoorFocus"]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0.0109508, 1.00195, -0.00986791)
+shape = SubResource("BoxShape3D_qptem")
+
+[node name="Camera3D" type="Camera3D" parent="Door/DoorFocus"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -1.14546, 1.22057, -0.0436573)
+fov = 60.0
+
+[node name="DeskTop" type="MeshInstance3D" parent="."]
+mesh = ExtResource("53")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="DeskTop"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DeskTop/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.237756, -0.45)
+shape = SubResource("BoxShape3D_fm864")
+
+[node name="Note" parent="." instance=ExtResource("54")]
+
+[node name="StickyNote" parent="." instance=ExtResource("54")]
+transform = Transform3D(-0.0891007, 0.0453991, -8.71533e-09, 0.0452591, 0.088826, -0.00784591, -0.00356196, -0.00699076, -0.0996917, 2.70256, 1.24738, -1.34562)
+
+[node name="Ambience" type="Node" parent="."]
+
+[node name="WavesAmbience" type="AudioStreamPlayer" parent="Ambience"]
+stream = ExtResource("55")
+volume_db = -5.0
+autoplay = true
+bus = &"SFX"
+
+[node name="ShipAmbience" type="AudioStreamPlayer" parent="Ambience"]
+stream = ExtResource("56")
+volume_db = -15.0
+autoplay = true
+bus = &"SFX"
+
+[node name="Outside" type="Node3D" parent="."]
+top_level = true
+
+[node name="Sea" type="MeshInstance3D" parent="Outside"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.0906, -12.0271, -34.0113)
+mesh = SubResource("QuadMesh_hwwg3")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("ShaderMaterial_cxymx")
+
+[node name="BlinkingLight" type="OmniLight3D" parent="Outside"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -100.55, -2.83497, 0)
+light_color = Color(0.868293, 0.837488, 0.812356, 1)
+light_energy = 40.0
+light_indirect_energy = 1.616
+light_volumetric_fog_energy = 1.619
+omni_range = 30.0
+script = ExtResource("58")
+
+[node name="LightMesh" type="MeshInstance3D" parent="Outside/BlinkingLight"]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, -7.83073, 0)
+mesh = SubResource("SphereMesh_fm864")
+
+[node name="Map" type="MeshInstance3D" parent="."]
+mesh = ExtResource("59")

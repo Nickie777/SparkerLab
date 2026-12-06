@@ -1,0 +1,56 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="FontFile" uid="uid://duontfruuqeks" path="res://fonts/permanent-marker.regular.ttf" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_wn01w"]
+colors = PackedColorArray(0.804743, 0.804743, 0.804743, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_lyp5m"]
+frequency = 0.0217
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_eo7dk"]
+width = 256
+as_normal_map = true
+bump_strength = 5.6
+color_ramp = SubResource("Gradient_wn01w")
+noise = SubResource("FastNoiseLite_lyp5m")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4lyw1"]
+albedo_color = Color(0.995131, 0.928772, 0, 1)
+albedo_texture = SubResource("NoiseTexture2D_eo7dk")
+
+[sub_resource type="QuadMesh" id="QuadMesh_7dxni"]
+material = SubResource("StandardMaterial3D_4lyw1")
+size = Vector2(1, 0.2)
+subdivide_width = 1
+center_offset = Vector3(0, 0.1, 0)
+orientation = 0
+
+[sub_resource type="QuadMesh" id="QuadMesh_n6aen"]
+material = SubResource("StandardMaterial3D_4lyw1")
+size = Vector2(1, 0.8)
+subdivide_width = 1
+center_offset = Vector3(0, -0.2, 0)
+orientation = 0
+
+[node name="Note" type="Node3D"]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.985996, 0.166769, 0, -0.166769, 0.985996, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("QuadMesh_7dxni")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = SubResource("QuadMesh_n6aen")
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0.01, -0.184111, 0)
+modulate = Color(0, 0, 0.160784, 1)
+text = "We are casting
+on 167.1MHz
+
+RND pass: 2984"
+font = ExtResource("1")
+font_size = 24
+outline_size = 0
+autowrap_mode = 3

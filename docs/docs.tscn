@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://ctxae2cqs16hy"]
+
+[ext_resource type="Theme" uid="uid://b1rkdc0tmde6t" path="res://theme_docs.tres" id="1"]
+[ext_resource type="Script" uid="uid://xacrp7bri4ij" path="res://docs/docs.gd" id="2"]
+
+[node name="Docs" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 39.0
+offset_right = -39.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Title"
+horizontal_alignment = 1
+
+[node name="Body" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Body"
+autowrap_mode = 3

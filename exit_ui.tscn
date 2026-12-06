@@ -1,0 +1,86 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvh88vw8karux"]
+
+[ext_resource type="Theme" uid="uid://c7iji7ybwvkcl" path="res://theme_prompts.tres" id="1"]
+[ext_resource type="Script" uid="uid://cs2c2nhbyx7gi" path="res://exit_ui.gd" id="2"]
+
+[node name="ExitUi" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="ExitPrompt" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 145.0
+offset_top = 150.0
+offset_right = -118.0
+offset_bottom = -288.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="ExitMessage" type="Label" parent="ExitPrompt"]
+layout_mode = 2
+text = "The door is locked for a reason.
+Are you sure you want to leave?"
+horizontal_alignment = 1
+
+[node name="ExitOptions" type="HBoxContainer" parent="ExitPrompt"]
+layout_mode = 2
+alignment = 1
+
+[node name="No" type="Button" parent="ExitPrompt/ExitOptions"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "NO"
+
+[node name="Yes" type="Button" parent="ExitPrompt/ExitOptions"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Yes"
+
+[node name="GridPrompt" type="VBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 145.0
+offset_top = 61.0
+offset_right = -118.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="ExitMessage" type="Label" parent="GridPrompt"]
+layout_mode = 2
+text = "If you run, you could make it to the lifeboat.
+But then where?"
+horizontal_alignment = 1
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="GridPrompt"]
+layout_mode = 2
+size_flags_vertical = 3
+stretch_mode = 1
+
+[node name="MapGrid" type="GridContainer" parent="GridPrompt/AspectRatioContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 8
+
+[node name="CancelButton" type="Button" parent="GridPrompt"]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Cancel"
+
+[connection signal="pressed" from="ExitPrompt/ExitOptions/No" to="." method="_on_no_pressed"]
+[connection signal="pressed" from="ExitPrompt/ExitOptions/Yes" to="." method="_on_yes_pressed"]
+[connection signal="pressed" from="GridPrompt/CancelButton" to="." method="_on_cancel_button_pressed"]

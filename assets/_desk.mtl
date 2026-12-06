@@ -1,0 +1,29 @@
+# Exported from Godot Engine
+
+newmtl _9
+Kd 0.2 0.113725 0.035294
+Ks 0.33 0.33 0.33
+map_Kd _desk/_9.png
+
+newmtl _12
+Kd 0.2 0.113725 0.035294
+Ks 0.33 0.33 0.33
+
+newmtl _35
+Kd 0.537255 0.517647 0.517647
+Ks 0.33 0.33 0.33
+
+newmtl _37
+Kd 0.168627 0.247059 0.164706
+Ks 0.33 0.33 0.33
+map_Kd _desk/_37.png
+
+newmtl _34
+Kd 0.466667 0.298039 0.109804
+Ks 0.33 0.33 0.33
+map_Kd _desk/_34.png
+
+newmtl Translucent_Glass_Gray
+Kd 0.501961 0.501961 0.501961
+Ks 0.33 0.33 0.33
+d 0.5

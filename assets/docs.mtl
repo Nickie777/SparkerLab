@@ -1,0 +1,10 @@
+# Exported from Godot Engine
+
+newmtl _19
+Kd 0.905882 0.831373 0.486275
+Ks 0.33 0.33 0.33
+map_Kd docs/_19.png
+
+newmtl M_0054_LightYellow
+Kd 1.0 1.0 0.878431
+Ks 0.33 0.33 0.33

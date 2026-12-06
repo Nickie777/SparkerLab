@@ -1,0 +1,20 @@
+# Exported from Godot Engine
+
+newmtl wood1
+Kd 0.945098 0.780392 0.168627
+Ks 0.33 0.33 0.33
+map_Kd _chair/wood1.png
+
+newmtl _25
+Kd 0.082353 0.086275 0.086275
+Ks 0.33 0.33 0.33
+map_Kd _chair/_25.png
+
+newmtl _10
+Kd 0.407843 0.231373 0.070588
+Ks 0.33 0.33 0.33
+map_Kd _chair/_10.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33

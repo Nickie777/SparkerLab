@@ -1,0 +1,62 @@
+# Exported from Godot Engine
+
+newmtl _6
+Kd 0.666667 0.666667 0.666667
+Ks 0.33 0.33 0.33
+map_Kd room/_6.jpg
+
+newmtl Color_M02
+Kd 0.776471 0.776471 0.776471
+Ks 0.33 0.33 0.33
+
+newmtl _20
+Kd 0.568627 0.666667 0.717647
+Ks 0.33 0.33 0.33
+map_Kd room/_20.png
+
+newmtl _21
+Kd 0.392157 0.745098 0.847059
+Ks 0.33 0.33 0.33
+map_Kd room/_21.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd room/_3.png
+
+newmtl _35
+Kd 0.537255 0.517647 0.517647
+Ks 0.33 0.33 0.33
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl BackColor
+Kd 0.643137 0.698039 0.733333
+Ks 0.33 0.33 0.33
+
+newmtl wood1
+Kd 0.945098 0.780392 0.168627
+Ks 0.33 0.33 0.33
+map_Kd room/wood1.png
+
+newmtl _25
+Kd 0.082353 0.086275 0.086275
+Ks 0.33 0.33 0.33
+map_Kd room/_25.png
+
+newmtl _28
+Kd 0.878431 0.862745 0.698039
+Ks 0.33 0.33 0.33
+map_Kd room/_28.png
+
+newmtl _30
+Kd 0.807843 0.682353 0.309804
+Ks 0.33 0.33 0.33
+map_Kd room/_30.png
+
+newmtl _34
+Kd 0.466667 0.298039 0.109804
+Ks 0.33 0.33 0.33
+map_Kd room/_34.png

@@ -1,0 +1,10 @@
+# Exported from Godot Engine
+
+newmtl wood1
+Kd 0.945098 0.780392 0.168627
+Ks 0.33 0.33 0.33
+map_Kd _rotate_clockhand/wood1.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33

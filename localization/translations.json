@@ -1,0 +1,14 @@
+{
+    "The door is locked for a reason.\nAre you sure you want to leave?": "Дверь заперта не просто так.\nВы уверены, что хотите уйти?",
+    "If you run, you could make it to the lifeboat.\nBut then where?": "Если поторопиться, можно добраться до шлюпки.\nНо куда плыть дальше?",
+    "NO": "НЕТ",
+    "No": "Нет",
+    "Yes": "Да",
+    "Cancel": "Отмена",
+    "OK": "ОК",
+    "Select options: Arrow keys": "Выбор: клавиши со стрелками",
+    "Confirm: Enter": "Подтвердить: Enter",
+    "Exit: S or Right Click": "Назад: S или правая кнопка мыши",
+    "Exit: S or Right-Click": "Назад: S или правая кнопка мыши",
+    "Language: F9": "Язык: F9"
+}

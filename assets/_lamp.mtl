@@ -1,0 +1,11 @@
+# Exported from Godot Engine
+
+newmtl _
+Kd 0.945098 0.780392 0.168627
+Ks 0.33 0.33 0.33
+d 0.48
+map_Kd _lamp/_.jpg
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33

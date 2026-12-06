@@ -1,0 +1,30 @@
+# Exported from Godot Engine
+
+newmtl _6
+Kd 0.666667 0.666667 0.666667
+Ks 0.33 0.33 0.33
+map_Kd walls/_6.jpg
+
+newmtl Formica_Speckled_Grey
+Kd 0.368627 0.411765 0.435294
+Ks 0.33 0.33 0.33
+map_Kd walls/Formica_Speckled_Grey.jpg
+
+newmtl Color_M02
+Kd 0.776471 0.776471 0.776471
+Ks 0.33 0.33 0.33
+
+newmtl _21
+Kd 0.392157 0.745098 0.847059
+Ks 0.33 0.33 0.33
+map_Kd walls/_21.png
+
+newmtl _20
+Kd 0.568627 0.666667 0.717647
+Ks 0.33 0.33 0.33
+map_Kd walls/_20.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd walls/_3.png

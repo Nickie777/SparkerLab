@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://jn4bk11uvdc0"]
+
+[ext_resource type="Theme" uid="uid://dsabnp3u3anyu" path="res://Theme_subs.tres" id="1"]
+[ext_resource type="Script" uid="uid://lgik4kx3r27x" path="res://stations/subtitles/radio_subtitles.gd" id="2"]
+
+[node name="RadioSubtitles" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 585.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="Label" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 32
+text = "Example Text"
+horizontal_alignment = 1

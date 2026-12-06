@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://bn3t2crf5i0qx"]
+
+[ext_resource type="Script" uid="uid://c3425sb7v0noc" path="res://focus_area_radio.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://dcwrkc7qonygs" path="res://fonts/Sixtyfour-Regular-VariableFont_BLED,SCAN.ttf" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tbcvo"]
+size = Vector3(0.402221, 0.379068, 0.261658)
+
+[node name="RadioFocus" type="Area3D"]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_tbcvo")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-1, -3.24504e-14, -8.74227e-08, -4.78299e-08, 0.83706, 0.54711, 7.31781e-08, 0.54711, -0.83706, 0.0574811, 0.570975, -0.66899)
+fov = 60.0
+
+[node name="FrequencyLabel" type="Label3D" parent="."]
+unique_name_in_owner = true
+transform = Transform3D(-1, -6.40269e-09, 8.7188e-08, 0, 0.997315, 0.0732382, -8.74228e-08, 0.0732382, -0.997315, 0.0419978, 0.112385, -0.125)
+pixel_size = 0.001
+texture_filter = 0
+modulate = Color(0.815686, 0.654902, 0, 0.396078)
+outline_modulate = Color(0.0330921, 0.00430755, 2.25613e-09, 0.686275)
+text = "125.0"
+font = ExtResource("2")
+font_size = 36

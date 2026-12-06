@@ -1,0 +1,25 @@
+# Exported from Godot Engine
+
+newmtl _20
+Kd 0.568627 0.666667 0.717647
+Ks 0.33 0.33 0.33
+map_Kd _walls_floor/_20.png
+
+newmtl _21
+Kd 0.392157 0.745098 0.847059
+Ks 0.33 0.33 0.33
+map_Kd _walls_floor/_21.png
+
+newmtl _6
+Kd 0.666667 0.666667 0.666667
+Ks 0.33 0.33 0.33
+map_Kd _walls_floor/_6.jpg
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd _walls_floor/_3.png
+
+newmtl Color_M02
+Kd 0.776471 0.776471 0.776471
+Ks 0.33 0.33 0.33

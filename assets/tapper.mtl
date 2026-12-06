@@ -1,0 +1,11 @@
+# Exported from Godot Engine
+
+newmtl _7
+Kd 0.905882 0.831373 0.486275
+Ks 0.33 0.33 0.33
+map_Kd tapper/_7.png
+
+newmtl _9
+Kd 0.2 0.113725 0.035294
+Ks 0.33 0.33 0.33
+map_Kd tapper/_9.png

@@ -1,0 +1,35 @@
+# Exported from Godot Engine
+
+newmtl _16
+Kd 0.082353 0.086275 0.086275
+Ks 0.33 0.33 0.33
+map_Kd taperec/_16.png
+
+newmtl _19
+Kd 0.878431 0.862745 0.698039
+Ks 0.33 0.33 0.33
+map_Kd taperec/_19.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl _17
+Kd 0.352941 0.368627 0.368627
+Ks 0.33 0.33 0.33
+map_Kd taperec/_17.png
+
+newmtl _15
+Kd 0.086275 0.137255 0.082353
+Ks 0.33 0.33 0.33
+map_Kd taperec/_15.png
+
+newmtl _20
+Kd 0.807843 0.682353 0.309804
+Ks 0.33 0.33 0.33
+map_Kd taperec/_20.png
+
+newmtl _18
+Kd 0.745098 0.776471 0.776471
+Ks 0.33 0.33 0.33
+map_Kd taperec/_18.png

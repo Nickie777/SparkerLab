@@ -1,0 +1,30 @@
+# Exported from Godot Engine
+
+newmtl _24
+Kd 0.745098 0.776471 0.776471
+Ks 0.33 0.33 0.33
+map_Kd door/_24.png
+
+newmtl _3
+Kd 0.905882 0.898039 0.890196
+Ks 0.33 0.33 0.33
+map_Kd door/_3.png
+
+newmtl FrontColor
+Kd 1.0 1.0 1.0
+Ks 0.33 0.33 0.33
+
+newmtl _14
+Kd 0.364706 0.54902 0.466667
+Ks 0.33 0.33 0.33
+map_Kd door/_14.png
+
+newmtl _48
+Kd 0.627451 0.423529 0.298039
+Ks 0.33 0.33 0.33
+map_Kd door/_48.jpg
+
+newmtl Wood_Veneer_02
+Kd 0.745098 0.501961 0.356863
+Ks 0.33 0.33 0.33
+map_Kd door/Wood_Veneer_02.jpg

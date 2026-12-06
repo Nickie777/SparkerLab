@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://d0ptn6rs4m5u5"]
+
+[ext_resource type="Theme" uid="uid://c7iji7ybwvkcl" path="res://theme_prompts.tres" id="1"]
+[ext_resource type="Script" uid="uid://dkqchnmxy61kh" path="res://game_ending/game_ending.gd" id="2"]
+[ext_resource type="AudioStream" uid="uid://c2jxkbd10gx44" path="res://assets/audio/ocean-outdoors.mp3" id="3"]
+
+[node name="GameEnding" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 0
+
+[node name="EndingText" type="Label" parent="MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+autowrap_mode = 3
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="OceanSounds" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3")
+volume_db = -11.855
