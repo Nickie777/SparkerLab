@@ -1,6 +1,8 @@
-[gd_scene load_steps=8 format=3]
+[gd_scene load_steps=9 format=3]
 
 [ext_resource type="FontFile" uid="uid://duontfruuqeks" path="res://fonts/permanent-marker.regular.ttf" id="1"]
+
+[ext_resource type="Script" path="res://localization/localized_note.gd" id="2_localized"]
 
 [sub_resource type="Gradient" id="Gradient_wn01w"]
 colors = PackedColorArray(0.804743, 0.804743, 0.804743, 1, 1, 1, 1, 1)
@@ -54,3 +56,4 @@ font = ExtResource("1")
 font_size = 24
 outline_size = 0
 autowrap_mode = 3
+script = ExtResource("2_localized")
