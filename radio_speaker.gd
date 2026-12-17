@@ -51,3 +51,11 @@ func _process(delta: float) -> void :
 	if RadioManager.current_station:
 		var station_player = station_players[RadioManager.current_station]
 		station_player.volume_linear = move_toward(station_player.volume_linear, RadioManager.get_tuning_amount(), 5 * delta)
+
+		if station_player.playing and station_player.stream != null and station_player.stream.resource_path == "res://assets/audio/numbers.ogg":
+			# Playback cursor, adjusted conservatively for audible output latency.
+			var position: float = maxf(0.0, station_player.get_playback_position() - AudioServer.get_output_latency())
+			RadioSubtitles.update_number_audio(position)
+			return
+
+	RadioSubtitles.end_number_audio()
